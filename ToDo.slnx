@@ -1,1 +1,5 @@
-<Solution />
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="TodoAPI/TodoAPI.csproj" />
+  </Folder>
+</Solution>
