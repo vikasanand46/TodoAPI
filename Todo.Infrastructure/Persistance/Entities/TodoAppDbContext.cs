@@ -18,6 +18,8 @@ namespace Todo.Infrastructure.Persistance.Entities
 
             modelBuilder.ApplyConfigurationsFromAssembly(typeof(TodoAppDbContext).Assembly);
 
+
+
             modelBuilder.Entity<TodoList>()
                 .HasOne(x => x.User)
                 .WithMany()
